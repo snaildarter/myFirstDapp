@@ -37,7 +37,7 @@ contract WishingTree {
         uint256 unlockTime
     );
     event WishBlessed(
-        uint256 indexed withId,
+        uint256 indexed wishId,
         address indexed blesser,
         uint256 amount,
         string message
